@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xcode-select --install)",
+      "Bash(softwareupdate --list)",
+      "Bash(git -C /Users/temirlandosmaganbetov/Desktop/Claude status)",
+      "Bash(gh auth:*)",
+      "Bash(brew install:*)",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//usr/local/bin/**)"
+    ]
+  }
+}
